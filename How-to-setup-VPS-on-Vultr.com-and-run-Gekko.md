@@ -18,7 +18,7 @@ If anyone wants to install GUI on Vultr VPS, I have provided steps below:
 7. Install 'lxterminal' with this command - `apt-get install lxterminal`
 8. Close xterm and run lxterminal via Accessories > Byodu Terminal
 9. You will need to install Nodejs before installing Gekko. Gekko requires version > 6. You can install it by executing below commands-
-`curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -` and
+`curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -` and
 `sudo apt-get install -y nodejs`
 10. Check npm version before proceeding to install Gekko by `npm -v`. If it is < 4.5, then Gekko might not run.
 Run `npm install npm -g` to update npm to latest version.
