@@ -25,7 +25,9 @@ WantedBy=multi-user.target
 
 ### Step 2:
 Enable gekko on startup:
-* sudo systemctl enable gekko
+```
+sudo systemctl enable gekko
+```
 
 That's it, really. Restart (sudo restart now) or manually start gekko using the command below.
 
@@ -33,24 +35,37 @@ That's it, really. Restart (sudo restart now) or manually start gekko using the 
 ### Other systemctl commands:
 
 Manually start the gekko service:
-* sudo systemctl start gekko
+```
+sudo systemctl start gekko
+```
 
 Manually stop the gekko service
-* sudo systemctl stop gekko
+```
+sudo systemctl stop gekko
+```
 
 Turn off gekko auto startup
-* sudo systemctl disable gekko
+```
+sudo systemctl disable gekko
+```
 
 Current status of the gekko service
-* sudo systemctl status gekko.service
+```
+sudo systemctl status gekko.service
+```
 
 See gekko's logs
-* sudo journalctl -u gekko
-
-Clear all but past 2 days of logs
-* sudo journalctl --vacuum-time=2d
-
-Note: You can not delete logs for a specific unit/service because all systemd unit logs are interlaced.
+```
+sudo journalctl -u gekko
+```
 
 Reload changes made to /etc/systemd/system/gekko.service (if you tweak it after it's initial use)
-* sudo systemctl daemon-reload
+```
+sudo systemctl daemon-reload
+```
+
+Gekko can be noisy. This will clear all but past 2 days of logs.
+Note: You can not delete logs for a specific unit/service because all systemd unit logs are interlaced. This will affect all unit logs!
+```
+sudo journalctl --vacuum-time=2d
+```
