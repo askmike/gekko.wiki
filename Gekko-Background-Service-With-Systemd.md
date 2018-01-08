@@ -24,18 +24,19 @@ WantedBy=multi-user.target
 ```
 
 ### Step 2:
-start gekko:
-sudo systemctl start gekko
+Enable gekko on startup:
+* sudo systemctl enable gekko
 
-That's it, really.
+That's it, really. Restart (sudo restart now) or manually start gekko using the command below.
+
 
 ### Other systemctl commands:
 
-Stop the gekko service
-* sudo systemctl stop gekko
+Manually start the gekko service:
+* sudo systemctl start gekko
 
-**Enable gekko on startup:**
-* sudo systemctl enable gekko
+Manually stop the gekko service
+* sudo systemctl stop gekko
 
 Turn off gekko auto startup
 * sudo systemctl disable gekko
