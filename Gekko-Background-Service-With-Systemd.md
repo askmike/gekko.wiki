@@ -2,7 +2,7 @@
 
 There are plenty of resources on how to run a node.js service with systemd, many could likely piece this together without help. This is a clear and to the point tutorial on how I successfully accomplished this task on a Debian 9 VPS server.
 
-For this example, I will be using the user/group admin/admin and Gekko install in ~/gekko. Replace user/group and path as necessary. If you remove the User= and Group= line it will run as root, don't do that.
+For this example, I will be using the user/group admin/admin and Gekko install in ~/gekko. Replace user/group and path as necessary. If you remove the User= and Group= lines it will run as root, don't do that.
 
 ### Step 1:
 sudo nano /etc/systemd/system/gekko.service
@@ -34,7 +34,7 @@ That's it, really.
 Stop the gekko service
 * sudo systemctl stop gekko
 
-Enable gekko on startup:
+**Enable gekko on startup:**
 * sudo systemctl enable gekko
 
 Turn off gekko auto startup
