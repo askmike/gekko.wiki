@@ -44,15 +44,20 @@ I cannot seem to remember all of the nodes required to install gekko, however th
 * `npm install tulip --unsafe-perm --build-from-source`
 
 
-#### To build from source, from GitHub
+#### To build from source, from GitHub:
 * `git clone https://github.com/user/repo`
 * `cd repo`
 * `sudo npm install /repo`
 
-#### For Source files elsewhere (wget?):
-* `wget https://project/releases/version/project_v_arm.foo'
+#### To Build from Source, from external sources:
+* `wget https://project/releases/version/project_v_arm.foo`
 * `cd gekko`
 * `sudo npm install /project_v_arm.foo`
+
+##  Usual Disclaimer regarding building for external source:
+* trust no one
+* not even me
+* review code before executing
 
 
 
