@@ -56,7 +56,7 @@ I cannot seem to remember all of the nodes required to install gekko, however th
 
 
 #
-##  Usual Disclaimer regarding building for external source:
+#### Usual Disclaimer regarding building from an external source:
 * trust no one (yup, not even me)
 * review code before executing
 * remember, whether simulating or making live trades, you're dealing with monies here. Just as eager as you are to earn honestly, the next person is eager to earn dishonestly. 
