@@ -39,6 +39,10 @@
 
 I cannot seem to remember all of the nodes required to install gekko, however the process is the same. As you continue along your install, you'll be asked to install different nodes (talib, node-pre-gyp, etc). For each and every one of these, you should find the source files. Many of them are on Github.
 
+* `npm install talib --unsafe-perm --build-from-source`
+* `npm install tulind --unsafe-perm --build-from-source`
+* `npm install tulip --unsafe-perm --build-from-source`
+
 #
 ## Until these directions are update, here are some generic instructions:
 
