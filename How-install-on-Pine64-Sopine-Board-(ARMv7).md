@@ -35,29 +35,31 @@
 
 
 #
-### Nodes...
-
+## Nodes...
+### Build from Source
 I cannot seem to remember all of the nodes required to install gekko, however the process is the same. As you continue along your install, you'll find that you are missing prerequisites. Different nodes (talib, node-pre-gyp, etc) are needed for different strategies and functions within Gekko. For each and every one of these, you should build from source. You may do this either by using `npm` or by finding the respective github repository for each (they exist!).
 
+### Using NPM
 * `npm install talib --unsafe-perm --build-from-source`
 * `npm install tulind --unsafe-perm --build-from-source`
 * `npm install tulip --unsafe-perm --build-from-source`
 
-
-#### To build from source, from GitHub:
+#### From GitHub:
 * `git clone https://github.com/user/repo`
 * `cd repo`
 * `sudo npm install /repo`
 
-#### To Build from Source, from external sources:
+#### (Carefully) Building from External sources: 
 * `wget https://project/releases/version/project_v_arm.foo`
 * `cd gekko`
 * `sudo npm install /project_v_arm.foo`
 
+
+#
 ##  Usual Disclaimer regarding building for external source:
-* trust no one
-* not even me
+* trust no one (yup, not even me)
 * review code before executing
+* remember, whether simulating or making live trades, you're dealing with monies here. Just as eager as you are to earn honestly, the next person is eager to earn dishonestly. 
 
 
 
